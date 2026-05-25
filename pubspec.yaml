@@ -1,0 +1,30 @@
+name: ventas_express
+description: "APK Android offline para gestion de ventas y tiendas fisicas."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.7
+  cryptography: ^2.7.0
+  file_picker: ^8.1.7
+  shared_preferences: ^2.5.3
+  mobile_scanner: ^7.2.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  sqflite: ^2.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - ventas-express-logo/

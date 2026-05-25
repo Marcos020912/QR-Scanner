@@ -1,0 +1,4 @@
+storePassword=<tu-contrasena-del-keystore>
+keyPassword=<tu-contrasena-de-la-clave>
+keyAlias=upload
+storeFile=<ruta-absoluta-al-keystore.jks>
